@@ -1,0 +1,2 @@
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+D:/study/practice[[:space:]]coding[[:space:]]or[[:space:]]just[[:space:]]coding/activities/plat-tech_project/images/bgvideo filter=lfs diff=lfs merge=lfs -text
